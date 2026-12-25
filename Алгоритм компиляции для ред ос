@@ -1,0 +1,17 @@
+gcc Code.c -o programm -lraylib -lGL -lm -lpthread -ldl -lrt -lX11 - компиляция
+
+1
+sudo dnf install git gcc make cmake mesa-libGL-devel libX11-devel libXrandr-devel libXinerama-devel libXcursor-devel libXi-devel alsa-lib-devel
+
+2
+git clone https://github.com
+cd raylib/src
+make PLATFORM=PLATFORM_DESKTOP
+
+3
+HOST="github"".com"
+git clone "https://${HOST}/raysan5/raylib.git"
+cd raylib/src
+make PLATFORM=PLATFORM_DESKTOP
+sudo make install
+
