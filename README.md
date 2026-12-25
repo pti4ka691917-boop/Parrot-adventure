@@ -15,10 +15,14 @@
 Шаг 1. Установка компилятора и зависимостей
 
 Откройте терминал и поэтапно выполните команды для установки компилятора GCC и системных библиотек, необходимых для работы графики и звука:
-bash
-sudo dnf install gcc make git cmake
-sudo dnf install alsa-lib-devel mesa-libGL-devel libX11-devel libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel
-Используйте код с осторожностью.
+
+ I. bash
+ 
+ II. sudo dnf install gcc make git cmake
+
+ III.sudo dnf install alsa-lib-devel mesa-libGL-devel libX11-devel libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel
+ 
+ПАНИКУЙТЕ!!!!!
 
 Шаг 2. Установка библиотеки raylib
 
