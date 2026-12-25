@@ -47,4 +47,11 @@ gcc main.c -o game -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
 ./game
 Используйте код с осторожностью.
 
-<img width="32" height="32" alt="parrot1_4" src="https://github.com/user-attachments/assets/d110dccd-0e97-4bdb-b615-16e30242b942" />
+<img width="32" height="32" alt="parrot1_4" src="https://github.com/user-attachments/assets/d110dccd-0e97-4bdb-b615-16e30242b942" />       <img width="32" height="32" alt="parrot1_4" src="https://github.com/user-attachments/assets/224521d7-2e9a-46a8-8ca7-fbb1be823f28" />
+<img width="32" height="32" alt="parrot1_4" src="https://github.com/user-attachments/assets/a656cb1f-85e9-4820-9d33-c2d1999fa9e1" />
+<img width="32" height="32" alt="parrot1_4" src="https://github.com/user-attachments/assets/48227ad4-fee0-46af-b6b1-55c37b64f39b" />
+<img width="32" height="32" alt="parrot1_4" src="https://github.com/user-attachments/assets/63dac74f-e7e3-4161-9d7a-34397c753468" />
+<img width="32" height="32" alt="parrot1_4" src="https://github.com/user-attachments/assets/4b6fd1f4-0218-4dcf-a76a-fff991b60328" />
+<img width="32" height="32" alt="parrot1_4" src="https://github.com/user-attachments/assets/ad9612c6-33d6-41d7-a463-0e21cf4f985e" />
+<img width="32" height="32" alt="parrot1_4" src="https://github.com/user-attachments/assets/bd88fdfc-3b91-43c8-82df-36e204a7d73e" />
+
