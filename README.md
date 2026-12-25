@@ -24,6 +24,7 @@ sudo dnf install alsa-lib-devel mesa-libGL-devel libX11-devel libXrandr-devel li
 
 Выполните следующие команды в терминале (например, на Рабочем столе), чтобы скачать и установить библиотеку raylib в систему:
 bash
+
  I. git clone --depth 1 https://github.com/raysan5/raylib.git
 
  II. cd raylib/src/
